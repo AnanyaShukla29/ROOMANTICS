@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" data-vibe="dreamy">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF6F1" />
+  <title>roomantic — love where you land</title>
+  <meta name="description" content="Roomantic — love where you land. Aesthetic posters, flags, mirrors & incense cigarettes for hostel rooms, student flats and gen z corners. Damage-free, student-priced." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>try { var v = JSON.parse(localStorage.getItem("roomantic:vibe")); if (v) document.documentElement.dataset.vibe = v; } catch (e) {}</script>
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Announcement -->
+  <div class="announce" role="region" aria-label="Offers">
+    <div class="announce__track">
+      <span>✦ free shipping above ₹499</span><span>✦ use code <b>ROOMIE15</b> for 15% off</span><span>✦ 100% damage-free wall tape included</span><span>✦ COD available pan-india</span><span>✦ hostel bulk orders → extra 10% off</span>
+      <span>✦ free shipping above ₹499</span><span>✦ use code <b>ROOMIE15</b> for 15% off</span><span>✦ 100% damage-free wall tape included</span><span>✦ COD available pan-india</span><span>✦ hostel bulk orders → extra 10% off</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <button class="icon-btn burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+
+      <a href="#top" class="logo" aria-label="roomantic home"><img class="logo__badge" src="images/logo.png" alt="" width="44" height="44" /><span>room<em>antic</em><span class="logo__heart">♡</span></span></a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <div class="nav__item has-mega">
+          <button class="nav__link">Shop <span class="chev">⌄</span></button>
+          <div class="mega">
+            <div class="mega__col">
+              <p class="mega__title">by product</p>
+              <a href="#shop" data-filter="product:poster">Posters</a>
+              <a href="#shop" data-filter="product:flag">Flags</a>
+              <a href="#shop" data-filter="product:mirror">Mirrors</a>
+              <a href="#shop" data-filter="product:incense">Incense Cigarettes</a>
+            </div>
+            <div class="mega__col">
+              <p class="mega__title">by space</p>
+              <a href="#shop" data-filter="space:bedroom">The Bedroom</a>
+              <a href="#shop" data-filter="space:office">Home Office</a>
+              <a href="#shop" data-filter="space:living">The Living Room</a>
+            </div>
+            <div class="mega__col">
+              <p class="mega__title">by corner</p>
+              <a href="#shop" data-filter="corner:coffee">Coffee Corner</a>
+              <a href="#shop" data-filter="corner:reading">Reading Corner</a>
+              <a href="#shop" data-filter="corner:gaming">The Gaming Space</a>
+              <a href="#shop" data-filter="corner:study">Study Nook</a>
+              <a href="#shop" data-filter="corner:chill">Chill Corner</a>
+            </div>
+            <div class="mega__promo">
+              <p class="hand">new drop!</p>
+              <p class="mega__promo-title">The Hostel Glow-Up Kit</p>
+              <p class="muted">4 posters + 1 flag + incense — ₹799</p>
+              <a href="#bundle" class="btn btn--sm">see the kit →</a>
+            </div>
+          </div>
+        </div>
+        <a class="nav__link" href="#by-product">Products</a>
+        <a class="nav__link" href="#by-space">Spaces</a>
+        <a class="nav__link" href="#by-corner">Corners</a>
+        <a class="nav__link" href="#quiz">Vibe Quiz</a>
+        <a class="nav__link" href="#gallery">#MyRoomantic</a>
+        <div class="nav__vibes">
+          <p class="mega__title">pick your vibe</p>
+          <div class="nav__vibes-row">
+            <button class="vibe-dot" data-vibe="dreamy" aria-label="Dreamy vibe"></button><span>dreamy</span>
+            <button class="vibe-dot" data-vibe="academia" aria-label="Dark academia vibe"></button><span>academia</span>
+            <button class="vibe-dot" data-vibe="y2k" aria-label="Y2K vibe"></button><span>y2k</span>
+            <button class="vibe-dot" data-vibe="sage" aria-label="Cottagecore vibe"></button><span>cottage</span>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="vibes" role="radiogroup" aria-label="Site vibe">
+          <button class="vibe-dot" data-vibe="dreamy" title="Dreamy" aria-label="Dreamy vibe"></button>
+          <button class="vibe-dot" data-vibe="academia" title="Dark Academia" aria-label="Dark academia vibe"></button>
+          <button class="vibe-dot" data-vibe="y2k" title="Y2K" aria-label="Y2K vibe"></button>
+          <button class="vibe-dot" data-vibe="sage" title="Cottagecore" aria-label="Cottagecore vibe"></button>
+        </div>
+        <button class="icon-btn" id="openSearch" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" id="openWish" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+          <span class="badge" id="wishCount">0</span>
+        </button>
+        <button class="icon-btn" id="openCart" aria-label="Cart">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="blob blob--1"></div><div class="blob blob--2"></div><div class="blob blob--3"></div>
+      <div class="hero__inner container">
+        <div class="hero__copy">
+          <p class="slogan reveal">love where you land <span>♡</span></p>
+          <p class="eyebrow reveal">aesthetic room decor · for hostelers, students & gen z</p>
+          <h1 class="hero__title reveal">your room,<br/>but make it <em>roomantic.</em></h1>
+          <p class="hero__sub reveal">Posters, flags, mirrors & incense cigarettes that turn a boring hostel wall into <span class="hand hand--accent">a whole mood</span>. Damage-free. Student-priced. Delivered in a cute box.</p>
+          <div class="hero__ctas reveal">
+            <a href="#shop" class="btn">shop the vibes</a>
+            <a href="#quiz" class="btn btn--ghost">find my aesthetic ✦</a>
+          </div>
+          <ul class="hero__stats reveal">
+            <li><b data-count="25000">0</b><span>rooms glowed-up</span></li>
+            <li><b data-count="4.9" data-decimals="1">0</b><span>avg. rating ★</span></li>
+            <li><b data-count="199" data-prefix="₹">0</b><span>posters from</span></li>
+          </ul>
+        </div>
+        <div class="hero__collage" id="collage" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- word marquee -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>posters</span><i>✦</i><span>flags</span><i>✦</i><span>mirrors</span><i>✦</i><span>incense</span><i>✦</i><span>love where you land</span><i>♡</i><span>main character energy</span><i>✦</i><span>hostel glow-up</span><i>✦</i>
+        <span>posters</span><i>✦</i><span>flags</span><i>✦</i><span>mirrors</span><i>✦</i><span>incense</span><i>✦</i><span>love where you land</span><i>♡</i><span>main character energy</span><i>✦</i><span>hostel glow-up</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- BY PRODUCT -->
+    <section class="section container" id="by-product">
+      <div class="section__head reveal">
+        <p class="eyebrow">01 — by product</p>
+        <h2>pick your <em>poison</em></h2>
+        <p class="muted">Four little things that do a lot of heavy lifting.</p>
+      </div>
+      <div class="product-cats" id="productCats"></div>
+    </section>
+
+    <!-- BY SPACE -->
+    <section class="section section--tint" id="by-space">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">02 — by space</p>
+          <h2>decorate <em>by room</em></h2>
+          <p class="muted">Curated edits for wherever you spend your hours.</p>
+        </div>
+        <div class="space-cats" id="spaceCats"></div>
+      </div>
+    </section>
+
+    <!-- BY CORNER -->
+    <section class="section container" id="by-corner">
+      <div class="section__head section__head--row reveal">
+        <div>
+          <p class="eyebrow">03 — by corner</p>
+          <h2>tiny corners, <em>big feelings</em></h2>
+        </div>
+        <div class="scroller-btns">
+          <button class="icon-btn icon-btn--ring" data-scroll="-1" aria-label="Scroll left">←</button>
+          <button class="icon-btn icon-btn--ring" data-scroll="1" aria-label="Scroll right">→</button>
+        </div>
+      </div>
+      <div class="corner-cats" id="cornerCats"></div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="section container" id="shop">
+      <div class="section__head reveal">
+        <p class="eyebrow">the shop</p>
+        <h2>everything <em>roomantic</em></h2>
+      </div>
+
+      <div class="filters reveal">
+        <div class="filters__groups" id="filterGroups"></div>
+        <div class="filters__tools">
+          <label class="field field--search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="shopSearch" placeholder="search ‘moon’, ‘coffee’…" />
+          </label>
+          <label class="field">
+            <span>under ₹<b id="priceVal">1500</b></span>
+            <input type="range" id="priceRange" min="150" max="1500" step="50" value="1500" />
+          </label>
+          <label class="field">
+            <select id="sortSel" aria-label="Sort">
+              <option value="featured">sort: featured</option>
+              <option value="low">price: low → high</option>
+              <option value="high">price: high → low</option>
+              <option value="rating">top rated</option>
+              <option value="new">newest</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p class="results-line" id="resultsLine"></p>
+      <div class="grid" id="productGrid"></div>
+      <div class="empty" id="emptyState" hidden>
+        <p class="hand">nothing here bestie :(</p>
+        <button class="btn btn--ghost" id="resetFilters">reset filters</button>
+      </div>
+    </section>
+
+    <!-- BUNDLE -->
+    <section class="section container" id="bundle">
+      <div class="bundle reveal">
+        <div class="bundle__art" id="bundleArt"></div>
+        <div class="bundle__copy">
+          <p class="sticker">limited drop</p>
+          <h2>The Hostel <em>Glow-Up</em> Kit</h2>
+          <p class="muted">4 A4 posters of your choice + 1 tapestry flag + a 10-pack of incense cigarettes + damage-free tape + fairy-light clips. Everything a blank wall needs.</p>
+          <div class="bundle__price"><b>₹799</b><s>₹1,326</s><span class="pill">save 40%</span></div>
+          <div class="countdown" id="countdown" aria-label="Offer ends in">
+            <div><b data-cd="d">00</b><span>days</span></div>
+            <div><b data-cd="h">00</b><span>hrs</span></div>
+            <div><b data-cd="m">00</b><span>min</span></div>
+            <div><b data-cd="s">00</b><span>sec</span></div>
+          </div>
+          <button class="btn" id="addBundle">add the kit to bag</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section section--tint" id="quiz">
+      <div class="container quiz">
+        <div class="section__head reveal">
+          <p class="eyebrow">vibe check ✦ 30 seconds</p>
+          <h2>what's your <em>room aesthetic?</em></h2>
+          <p class="muted">Answer 3 questions — we'll style the whole site to match and pick your perfect pieces.</p>
+        </div>
+        <div class="quiz__card reveal" id="quizCard"></div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section container">
+      <div class="perks">
+        <div class="perk reveal"><span class="perk__ico">🩹</span><h3>damage-free</h3><p>Warden-approved. Our tape peels off clean — no deposit drama.</p></div>
+        <div class="perk reveal"><span class="perk__ico">🎓</span><h3>student pricing</h3><p>Posters from ₹199. Extra 10% off for hostel bulk orders.</p></div>
+        <div class="perk reveal"><span class="perk__ico">📦</span><h3>24h dispatch</h3><p>Rolled in tubes, packed with love, shipped pan-India. COD too.</p></div>
+        <div class="perk reveal"><span class="perk__ico">♻️</span><h3>planet-kind</h3><p>Recycled paper, plastic-free packing, tobacco-free incense.</p></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section container" id="gallery">
+      <div class="section__head reveal">
+        <p class="eyebrow">#MyRoomantic</p>
+        <h2>real rooms, <em>real glow&#8209;ups</em></h2>
+        <p class="muted">Tag us <b>@roomantic.in</b> to get featured (and a surprise freebie).</p>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section--tint testimonials">
+      <div class="section__head container reveal">
+        <p class="eyebrow">love notes</p>
+        <h2>they said it, <em>not us</em></h2>
+      </div>
+      <div class="tmarquee"><div class="tmarquee__track" id="tTrack"></div></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section container faq-wrap">
+      <div class="section__head reveal">
+        <p class="eyebrow">questions?</p>
+        <h2>the <em>fine print</em>, but cute</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Will the posters damage my hostel walls?</summary><p>Nope. Every order ships with our damage-free mounting tape that peels off clean. Mirrors come with removable adhesive strips rated for their weight.</p></details>
+        <details><summary>What exactly are incense cigarettes?</summary><p>They're slim, cigarette-shaped incense sticks — 100% tobacco-free & nicotine-free, made from herbs, resins and essential oils. Light the tip, place on the holder, and let your room smell like a café in Paris. Not for smoking, only for aroma. ✦</p></details>
+        <details><summary>What sizes do posters come in?</summary><p>A4 (₹199-249) and A3 (+₹100). Printed on 300 GSM matte art paper so colours stay dreamy.</p></details>
+        <details><summary>How long does delivery take?</summary><p>We dispatch within 24 hours. Metro cities: 2-4 days, rest of India: 4-7 days.</p></details>
+        <details><summary>Can my whole hostel floor order together?</summary><p>Yes! Orders of 10+ items get an extra 10% off and free shipping. DM us on Instagram for a bulk code.</p></details>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section container">
+      <div class="news reveal">
+        <div class="news__deco" aria-hidden="true">✦ ✧ ✦</div>
+        <h2>join the <em>roomies</em> club</h2>
+        <p class="muted">Early access to drops, wallpaper freebies & a 15% off code. No spam, pinky promise.</p>
+        <form class="news__form" id="newsForm">
+          <input type="email" required placeholder="your@email.com" aria-label="Email" />
+          <button class="btn" type="submit">get my code</button>
+        </form>
+        <div class="news__code" id="newsCode" hidden>
+          <p>your code is</p>
+          <button class="code" id="copyCode" title="Click to copy">ROOMIE15</button>
+          <p class="hand">tap to copy ♡</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo logo--lg"><img class="logo__badge" src="images/logo.png" alt="roomantic logo" width="110" height="110" /></a>
+        <p class="footer__slogan">love where you land ♡</p>
+        <p class="muted">aesthetic room decor for people who live in 10×12 ft and still have main character dreams.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Pinterest">pin</a><a href="#" aria-label="YouTube">yt</a><a href="#" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div><p class="mega__title">by product</p><a href="#shop" data-filter="product:poster">Posters</a><a href="#shop" data-filter="product:flag">Flags</a><a href="#shop" data-filter="product:mirror">Mirrors</a><a href="#shop" data-filter="product:incense">Incense Cigarettes</a></div>
+      <div><p class="mega__title">by space</p><a href="#shop" data-filter="space:bedroom">The Bedroom</a><a href="#shop" data-filter="space:office">Home Office</a><a href="#shop" data-filter="space:living">The Living Room</a></div>
+      <div><p class="mega__title">by corner</p><a href="#shop" data-filter="corner:coffee">Coffee Corner</a><a href="#shop" data-filter="corner:reading">Reading Corner</a><a href="#shop" data-filter="corner:gaming">The Gaming Space</a><a href="#shop" data-filter="corner:study">Study Nook</a><a href="#shop" data-filter="corner:chill">Chill Corner</a></div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> roomantic — love where you land. made with ♡ in a hostel room.</span>
+      <span>shipping · returns · privacy · contact</span>
+    </div>
+    <div class="footer__giant" aria-hidden="true">roomantic</div>
+  </footer>
+
+  <!-- overlays -->
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>your bag <span class="hand" id="bagCountTxt"></span></h3>
+      <button class="icon-btn" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="ship">
+      <p id="shipMsg"></p>
+      <div class="ship__bar"><span id="shipBar"></span></div>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot">
+      <form class="coupon" id="couponForm">
+        <input id="couponIn" placeholder="coupon code" aria-label="Coupon code" />
+        <button class="btn btn--ghost btn--sm" type="submit">apply</button>
+      </form>
+      <div class="totals" id="totals"></div>
+      <button class="btn btn--block" id="checkout">checkout ✦</button>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="wishDrawer" aria-label="Wishlist" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>wishlist <span class="hand">♡</span></h3>
+      <button class="icon-btn" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="drawer__body" id="wishItems"></div>
+  </aside>
+
+  <div class="modal" id="quickView" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__box" id="qvBox"></div>
+  </div>
+
+  <div class="search-ov" id="searchOv" aria-hidden="true">
+    <div class="search-ov__inner">
+      <div class="search-ov__bar">
+        <input id="globalSearch" placeholder="search posters, flags, moods…" aria-label="Search products" />
+        <button class="icon-btn" data-close aria-label="Close">✕</button>
+      </div>
+      <div class="search-ov__tags">
+        <span>try:</span><button>moon</button><button>coffee</button><button>gaming</button><button>lavender</button><button>mirror</button>
+      </div>
+      <div class="search-ov__results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
