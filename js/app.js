@@ -86,7 +86,7 @@
   const arrow = `<span class="arrow">→</span>`;
 
   function buildCategories() {
-    const reps = { poster: "lv2", flag: "f1", mirror: "m2", incense: "i2" };
+    const reps = { poster: "lv2", flag: "bf2", mirror: "bm1", incense: "i2" };
     $("#productCats").innerHTML = CATEGORIES.product.map((c, i) => `
       <a href="#shop" class="pcat reveal" style="--c:${c.tint};--d:${i * 80}ms" data-filter="product:${c.key}">
         <span class="pcat__num">0${i + 1} · ${count("product", c.key)} items</span>
@@ -177,7 +177,11 @@
     else if (s === "high") list.sort((a, b) => b.price - a.price);
     else if (s === "rating") list.sort((a, b) => b.rating - a.rating || b.reviews - a.reviews);
     else if (s === "new") list.sort((a, b) => (b.tag === "new") - (a.tag === "new"));
-    else if (group === "space") list.sort((a, b) => (b.spaces[0] === value) - (a.spaces[0] === value)); // a space's own collection first
+    else if (group === "space") {
+      // a space's own collection first, real-photo products ahead of illustrated ones
+      const score = p => (p.spaces[0] === value ? 2 : 0) + (p.img ? 1 : 0);
+      list.sort((a, b) => score(b) - score(a));
+    }
     return list;
   }
   const haystack = p => [p.name, p.type, TYPE_NAME[p.type], p.desc, p.vibe, p.scent, p.line, ...(p.text || []), ...p.spaces, ...p.corners].join(" ").toLowerCase();

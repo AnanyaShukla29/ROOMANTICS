@@ -138,6 +138,23 @@ const PRODUCTS = [
     spaces: ["bedroom"], corners: ["chill"], vibe: "dreamy", pal: "lilac", motif: "leaves", line: "dream a little",
     desc: "Soft organic blobs in lilac & pink. Like a cloud you can hang." },
 
+  // ---------- FLAGS · BEDROOM COLLECTION (real photos) ----------
+  { id: "bf1", name: "The Coolest Woman", type: "flag", price: 449, mrp: 649, rating: 4.9, reviews: 198, tag: "bestseller", img: "images/flags/coolest-woman.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "academia",
+    desc: "Leopard print meets an F1 grid, with a bold red 'The Coolest Woman You Know' patch. Main character wall flag." },
+  { id: "bf2", name: "Golden Lap", type: "flag", price: 449, mrp: 649, rating: 4.8, reviews: 176, tag: "trending", img: "images/flags/golden-lap.webp",
+    spaces: ["bedroom", "office"], corners: ["gaming", "chill"], vibe: "y2k",
+    desc: "A race car streaking through a burnt-orange sunset blur. Pure speed and warm colour for your wall." },
+  { id: "bf3", name: "Diamond Glove", type: "flag", price: 399, mrp: 599, rating: 4.8, reviews: 154, tag: "new", img: "images/flags/diamond-glove.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "y2k",
+    desc: "A crystal-covered glove flashing the OK sign on deep black. Sparkly, cheeky and very extra." },
+  { id: "bf4", name: "Chequered Finish", type: "flag", price: 449, mrp: 649, rating: 4.9, reviews: 211, tag: "fan fav", img: "images/flags/chequered-finish.webp",
+    spaces: ["bedroom", "living"], corners: ["gaming"], vibe: "academia",
+    desc: "Vintage sepia F1 finish line with a waving chequered flag. Old-money, minimalist motorsport vibes." },
+  { id: "bf5", name: "Muse in Monochrome", type: "flag", price: 449, mrp: 649, rating: 4.7, reviews: 132, img: "images/flags/gucci-muse.webp",
+    spaces: ["bedroom"], corners: ["chill", "reading"], vibe: "academia",
+    desc: "A moody black-and-white fashion portrait with retro glasses. Editorial magazine energy on fabric." },
+
   // ---------- FLAGS ----------
   { id: "f1",  name: "Good Vibes Only",       type: "flag", price: 349, mrp: 499, rating: 4.9, reviews: 702, tag: "bestseller",
     spaces: ["bedroom", "living"], corners: ["chill"], vibe: "y2k", pal: "cherry", text: ["GOOD VIBES", "ONLY"],
@@ -157,6 +174,23 @@ const PRODUCTS = [
   { id: "f6",  name: "Sunday Reset",          type: "flag", price: 379, mrp: 529, rating: 4.7, reviews: 198,
     spaces: ["bedroom", "living"], corners: ["chill", "reading"], vibe: "sage", pal: "sage", text: ["SUNDAY", "RESET"],
     desc: "Earthy sage tapestry for slow mornings and clean sheets." },
+
+  // ---------- MIRRORS · BEDROOM COLLECTION (real photos) ----------
+  { id: "bm1", name: "Iconic Mirror",          type: "mirror", price: 899,  mrp: 1299, rating: 4.9, reviews: 214, tag: "bestseller", img: "images/mirrors/iconic.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "academia",
+    desc: "Square mirror set in a plush leopard-print frame with silver 'Iconic' script and crystal studs. Pure glam." },
+  { id: "bm2", name: "Diamond Touch Mirror",   type: "mirror", price: 999,  mrp: 1399, rating: 4.8, reviews: 167, tag: "trending", img: "images/mirrors/diamond-touch.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "y2k",
+    desc: "A crystal-studded glove framing the mirror on a starry black backdrop. Sparkle every time you check your fit." },
+  { id: "bm3", name: "Fashion Killa Mirror",   type: "mirror", price: 949,  mrp: 1349, rating: 4.8, reviews: 143, tag: "new", img: "images/mirrors/fashion-killa.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "academia",
+    desc: "Bold editorial 'FASHION KILLA' type in textured gold tones around a square mirror. For your OOTD corner." },
+  { id: "bm4", name: "Out Of Time Mirror",     type: "mirror", price: 899,  mrp: 1299, rating: 4.7, reviews: 128, img: "images/mirrors/out-of-time.webp",
+    spaces: ["bedroom", "living"], corners: ["chill", "reading"], vibe: "academia",
+    desc: "Grungy black-and-cream music-zine collage frame with lyrics and film strips. Moody, nostalgic, 3am energy." },
+  { id: "bm5", name: "Absolute Baddie Mirror", type: "mirror", price: 849,  mrp: 1199, rating: 4.9, reviews: 239, tag: "fan fav", img: "images/mirrors/absolute-baddie.webp",
+    spaces: ["bedroom"], corners: ["chill"], vibe: "y2k",
+    desc: "Minimal black frame with huge cobalt-blue 'ABSOLUTE BADDIE' type. Confidence boost included." },
 
   // ---------- MIRRORS ----------
   { id: "m1",  name: "Cloud Mirror",          type: "mirror", price: 899,  mrp: 1299, rating: 4.9, reviews: 410, tag: "bestseller",
